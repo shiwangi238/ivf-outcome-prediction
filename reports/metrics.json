@@ -1,0 +1,82 @@
+{
+  "source": "synthetic cohort",
+  "n_cycles": 19898,
+  "cross_validation": {
+    "logistic_age_only": {
+      "roc_auc": 0.6546,
+      "pr_auc": 0.4531,
+      "brier": 0.2075,
+      "ece": 0.0073
+    },
+    "logistic_spline": {
+      "roc_auc": 0.6961,
+      "pr_auc": 0.5117,
+      "brier": 0.1995,
+      "ece": 0.0062
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.6932,
+      "pr_auc": 0.5069,
+      "brier": 0.2003,
+      "ece": 0.0102
+    },
+    "prevalence_baseline": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.3348,
+      "brier": 0.2227,
+      "ece": 0.0
+    }
+  },
+  "holdout_gradient_boosting": {
+    "roc_auc": 0.6802476497477221,
+    "pr_auc": 0.4979355430672843,
+    "brier": 0.20311663985686945,
+    "ece": 0.01315327054007909
+  },
+  "age_band_calibration": [
+    {
+      "band": "<35",
+      "n": 8180,
+      "observed": 0.445,
+      "predicted": 0.441
+    },
+    {
+      "band": "35-37",
+      "n": 5225,
+      "observed": 0.352,
+      "predicted": 0.352
+    },
+    {
+      "band": "38-39",
+      "n": 2757,
+      "observed": 0.24,
+      "predicted": 0.247
+    },
+    {
+      "band": "40-42",
+      "n": 2497,
+      "observed": 0.178,
+      "predicted": 0.179
+    },
+    {
+      "band": "43+",
+      "n": 1239,
+      "observed": 0.061,
+      "predicted": 0.061
+    }
+  ],
+  "permutation_importance": {
+    "age": 0.10171,
+    "blastocyst_transfer": 0.01438,
+    "previous_ivf_cycles": 0.01219,
+    "eggs_collected": 0.0099,
+    "bmi": 0.00647,
+    "previous_live_birth": 0.00138,
+    "smoker": 0.00088,
+    "cause": 0.00044,
+    "frozen_cycle": 0.00028,
+    "embryos_transferred": 0.00027,
+    "amh": -7e-05,
+    "afc": -0.00098
+  }
+}
